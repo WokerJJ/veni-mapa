@@ -1,8 +1,8 @@
 {
   "region": "roldanillo",
-  "protomaps_build": "20260929",
-  "bytes": 1652451,
-  "sha256": "2d3e238271a9d0ccdd44953905a97e09551cf05b46aee4dc50e1caf5c76d5dfc",
+  "protomaps_build": "20261203",
+  "bytes": 1881343,
+  "sha256": "d4c735afc23d70c46df439887b7582a2cf1b80e3f6301c8241e4f23c83349b89",
   "tiles": 961,
   "tiles_by_zoom": {
     "0": 1,
